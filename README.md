@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Brian
 
-<!--
-**muthomiBrian/muthomiBrian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer with breadth across backend, mobile, infrastructure, and delivery systems, and depth in solving difficult technical problems.
 
-Here are some ideas to get you started:
+I design and architect software for reliability, speed, and safe change through testable architecture, clear system boundaries, and operational simplicity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+- Backend and distributed systems
+- Mobile and cross-platform applications
+- Cloud infrastructure and deployment systems
+- Release engineering and CI/CD
+- Debugging correctness, performance, and reliability issues
+- AI-enabled product and engineering workflows
+
+## Selected strengths
+- Designing systems that are easier to change safely
+- Modernizing brittle codebases
+- Improving delivery speed through testability and automation
+- Investigating hard cross-stack production issues
+
+## Current focus
+- Building reliable product and platform systems
+- AI-enabled engineering workflows
+- Architecture for maintainability and fast iteration
